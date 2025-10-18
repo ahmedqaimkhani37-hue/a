@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="p"></p>
+    <div id="div">
+    <button id="button1" onclick="increment()">+</button>
+    <button id="button2" onclick="decrement()">-  </button>
+    </div>
+</body>
+<script>
+        let p = document.getElementById('p');
+        p.innerHTML = 0;
+        let count = 0;
+        let div = document.getElementById('div');
+        let btn = document.getElementById('button');
+        let button = document.getElementById('button');
+       function increment() {
+        count++;
+        p.innerHTML = count;
+        console.log(count);
+        if (count == 0) {
+            alert('you are going to positive side')
+        }else if(count == 100){
+            alert('congratulation you have done a century')
+        }
+       }
+       function decrement() {
+        count--;
+        p.innerHTML = count;
+        console.log(count);
+        if (count == 0) {
+         alert('you are going to negative side')
+        }
+       }
+</script>
+</html>
